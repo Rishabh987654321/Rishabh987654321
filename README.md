@@ -1,6 +1,6 @@
 # Hi there 👋 I'm Rishabh Kumar
 
-### Frontend Engineer • React • TypeScript • Performance Enthusiast
+### Ai Engineer • React • TypeScript • Performance Enthusiast • AI • Python •
 
 I'm a Software Engineer passionate about building fast, scalable, and delightful web applications. My primary focus is creating high-performance frontend experiences with **React** and **TypeScript**, while also building robust backend services using **Python**, **Django**, and **RestAPI**.
 
